@@ -1,0 +1,10 @@
+id: bande_rivals
+enabled: true
+items:
+  bande_rivals:
+    name: "&c&lRivaler"
+    material: INK_SACK
+    data: 1
+    slot: 32
+    lore:
+      - "&8&l » &7Klik for at ændre på bandens rivaler."

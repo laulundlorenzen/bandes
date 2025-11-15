@@ -1,0 +1,52 @@
+gui:
+  id: bande_rivals
+  title: '&3&lBANDENS &f&lRIVALER'
+  rows: 5
+  slots:
+    top_border:
+      item:
+        material: STAINED_GLASS_PANE
+        data: 3
+    bottom_border:
+      item:
+        material: STAINED_GLASS_PANE
+    back_button:
+      item:
+        slot: 40
+        name: "&c&lGå tilbage"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ=="
+        lore:
+          - "&8&l » &7Gå til den forrige menu."
+    rival:
+      item:
+        slot: 9 # Dette er start slottet hvor allies starter
+        name: "&c&l<name>"
+        material: SKULL
+        lore:
+          - "&8 ● &7Navn&8: &f<name> (<id>)"
+          - "&8 ● &7Level&8: &f<level>"
+          - "&8 ● &7Leder&8: &f<owner>"
+          - ""
+          - "&b&l » &7Klik for at fjerne rivalen."
+    no_rivals:
+      item:
+        slot: 22
+        name: "&c&lIngen Rivaler"
+        material: BARRIER
+        lore:
+          - "&c&l » &7Din bande har ingen rivaler."
+    add_rival:
+      item:
+        slot: 38
+        name: "&a&lTilføj Rival"
+        material: STONE
+        lore:
+          - "&8&l » &7Klik for at gøre en bande til rival."
+    add_rival_no_permission:
+      item:
+        slot: 38
+        name: "&c&lTilføj Rival"
+        material: BARRIER
+        lore:
+          - "&8&l » &7Det kræver <permission_relationships> &7for at tilføje rivaler."

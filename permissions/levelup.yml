@@ -1,0 +1,7 @@
+id: levelup # Ikke rør denne.
+name: Level Op
+default: 1 # Leder
+slot: 25
+description:
+  - "&fAdgang til at level"
+  - "&fbanden op."

@@ -1,0 +1,19 @@
+id: rename_bande
+enabled: true
+items:
+  rename_bande:
+    name: "&a&lSkift bandens navn"
+    material: NAME_TAG
+    slot: 19
+    lore:
+      - "&7Skift bandens navn."
+      - "&7Pris&8: &f$%bande_config_rename_price% &8(&ffra bandens penge&8)"
+      - ""
+      - "&8&l » &7Klik for at skifte bandens navn."
+  locked_item:
+    name: "&c&lSkift bandens navn"
+    material: BARRIER
+    slot: 19
+    lore:
+      - "&7Du har ikke adgang til at"
+      - "&7skifte bandens navn."

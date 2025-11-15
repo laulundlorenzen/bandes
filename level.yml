@@ -1,0 +1,88 @@
+level:
+  1:
+    penge: 150000
+  2:
+    penge: 200000
+    medlemmer: 5
+    kills: 50
+  3:
+    penge: 250000
+    medlemmer: 10
+    kills: 100
+  4:
+    penge: 300000
+    medlemmer: 15
+    kills: 200
+    brød: 10
+    string: 5
+  5:
+    penge: 400000
+    medlemmer: 20
+    kills: 350
+    diamondblocks: 10
+    alliance-skade: 100
+    bande-skade: 100
+  6:
+    penge: 500000
+    medlemmer: 30
+    kills: 500
+    brød: 25
+    diagear: 5
+    heads: 5
+  7:
+    penge: 600000
+    medlemmer: 35
+    kills: 700
+    diamondblocks: 20
+  8:
+    penge: 750000
+    medlemmer: 40
+    kills: 900
+    område: 25
+  9:
+    penge: 900000
+    medlemmer: 50
+    kills: 1200
+    brød: 50
+  10:
+    penge: 1100000
+    medlemmer: 60
+    kills: 1500
+    alliance-skade: 150
+    bande-skade: 150
+    diagear: 10
+  11:
+    penge: 1300000
+    medlemmer: 70
+    kills: 2000
+    heads: 10
+    diamondblocks: 30
+  12:
+    penge: 1500000
+    medlemmer: 80
+    kills: 2500
+    område: 50
+    brød: 100
+  13:
+    penge: 2000000
+    medlemmer: 100
+    kills: 3500
+    diagear: 20
+    diamondblocks: 50
+  14:
+    penge: 2500000
+    medlemmer: 120
+    kills: 5000
+    alliance-skade: 200
+    bande-skade: 200
+    heads: 20
+  15:
+    penge: 3000000
+    medlemmer: 150
+    kills: 7000
+    område: 75
+    brød: 150
+    diamondblocks: 100
+    diagear: 30
+    alliance-skade: 300
+    bande-skade: 300

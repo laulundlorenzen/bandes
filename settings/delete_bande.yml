@@ -1,0 +1,23 @@
+id: delete_bande
+enabled: true
+items:
+  delete_bande:
+    name: "&c&lSlet Bande"
+    material: BARRIER
+    slot: 25
+    lore:
+      - "&7Dette vil slette din bande, og"
+      - "&7alt data tilknyttet. Dette kan"
+      - "&7ikke blive fortrudt."
+      - ""
+      - "&8&l » &7Klik her for at slette din bande."
+  leave_bande:
+    name: "&c&lForlad Bande"
+    material: BARRIER
+    slot: 25
+    lore:
+      - "&7Dette vil slette din bande, og"
+      - "&7alt data tilknyttet. Dette kan"
+      - "&7ikke blive fortrudt."
+      - ""
+      - "&8&l » &7Klik her for at slette din bande."

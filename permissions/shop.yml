@@ -1,0 +1,7 @@
+id: shop # Ikke rør denne.
+name: Butikken
+default: 3 # Officer
+slot: 23
+description:
+  - "&fAdgang til at købe"
+  - "&fi bande butikken."

@@ -1,0 +1,19 @@
+id: bande_levelup
+enabled: true
+items:
+  bande_levelup:
+    name: "&a&lLevelup"
+    material: NETHER_STAR
+    slot: 34
+    lore:
+      - "&7Hvis banden har løst alle opgaverne,"
+      - "&7kan den stige i level."
+      - ""
+      - "&8&l » &7Klik for at levelup banden.."
+  locked_item:
+    name: "&c&lLevelup"
+    material: BARRIER
+    slot: 34
+    lore:
+      - "&7Du har ikke adgang til at"
+      - "&7levelup banden."

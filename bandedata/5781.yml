@@ -1,0 +1,41 @@
+Navn: Hajj
+Level: 1
+Bank: 0
+Members:
+  List:
+  - f50784e3-5e12-427b-973d-750e51c591fa
+  f50784e3-5e12-427b-973d-750e51c591fa:
+    Level: 4
+    Name: MALTHE_13
+Medlemmer: 4
+Bandeskade: 100
+Allyskade: 100
+Alliancepladser: 1
+Rivalpladser: 1
+Promoterolle: 3
+Demoterolle: 3
+Alliancerolle: 3
+Rivalrolle: 3
+Levelrolle: 4
+FFrolle: 2
+Kickrolle: 2
+Namerolle: 4
+Neutralrolle: 3
+Inviterolle: 2
+Vagtvault: 0
+Kills: 0
+Døde: 0
+Område: 0
+Vagtkills: 0
+Officerkills: 0
+Inspektørkills: 0
+Direktørkills: 0
+Rivaler:
+  List: []
+Alliancer:
+  List: []
+Brød: 0
+String: 0
+Heads: 0
+Diagear: 0
+FriendlyFire: false

@@ -1,0 +1,41 @@
+id: buy_members
+items:
+  buy_item:
+    name: "&b&lKøb medlemmere"
+    material: DIAMOND_CHESTPLATE
+    slot: 19
+    lore:
+      - "&7Køb plads til et medlem mere."
+      - "&8&l » &7Nuværende&8: &b<max_members>"
+      - "&8&l » &7Pris&8: &b${price}"
+  locked_max:
+    name: "&c&lKøb medlemmere"
+    material: BARRIER
+    slot: 19
+    lore:
+      - "&7Køb plads til et medlem mere."
+      - "&8&l » &cMaks opnået i dette level."
+variables:
+  max: # Max members for each level.
+    1: 3
+    2: 4
+    3: 5
+    4: 6
+    5: 7
+    6: 8
+    7: 9
+    8: 10
+    9: 12
+    10: 14
+  price: # Price for each member, starts with 4, since default max members is 3, if a price isn't defined for an amount, it defaults to the latest one.
+    2: 2500
+    3: 5000
+    4: 12500
+    5: 35000
+    6: 80000
+    7: 150000
+    8: 350000
+    9: 750000
+    10: 1250000
+    11: 1750000
+    12: 2500000

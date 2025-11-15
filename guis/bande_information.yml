@@ -1,0 +1,98 @@
+gui:
+  id: bande_information
+  title: '&3&lDIN &f&lBANDE'
+  rows: 6
+  slots:
+    top_border:
+      item:
+        material: STAINED_GLASS_PANE
+        data: 3
+    bottom_border:
+      item:
+        material: STAINED_GLASS_PANE
+    back_button:
+      item:
+        slot: 49
+        name: "&c&lGå tilbage"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ=="
+        lore:
+          - "&8&l » &7Gå til den forrige menu."
+    allies:
+      item:
+        slot: 19
+        name: "&a&lJeres Allierede"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTI2ZWM3Y2QzYjZhZTI0OTk5NzEzN2MxYjk0ODY3YzY2ZTk3NDk5ZGEwNzFiZjUwYWRmZDM3MDM0MTMyZmEwMyJ9fX0="
+        lore:
+          - "{allies}"
+    information:
+      item:
+        slot: 21
+        name: "&f&lInformation"
+        material: BOOK_AND_QUILL
+        lore:
+          - "&8 ● &7Navn&8: &f<name> (<id>)"
+          - "&8 ● &7Level&8: &f<level>"
+          - "&8 ● &7Oprettet&8: &f<created>"
+          - "&8 ● &7Sidst set&8: &f<lastseen>"
+    members:
+      item:
+        slot: 23
+        name: "&d&lMedlemmer"
+        material: SKULL # If SKULL the value will be set to owner of bande
+        lore:
+          - "{members}"
+    limitations:
+      item:
+        slot: 25
+        name: "&b&lBegrænsninger"
+        material: DIAMOND_CHESTPLATE
+        lore:
+          - "&8 ● &7Medlemmer&8: &b<amount_members>&8/&3<max_members>"
+          - "&8 ● &7Allierede&8: &b<amount_allies>&8/&3<max_allies>"
+          - "&8 ● &7Rivaler&8: &b<amount_rivals_own>&8/&3<max_rivals>"
+          - "&8 ● &7Bande skade&8: &b<shop_bandeskade>%"
+          - "&8 ● &7Alliance skade&8: &b<shop_allyskade>%"
+    rivals:
+      item:
+        slot: 28
+        name: "&c&lJeres rivaler"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJkZDExZGEwNDI1MmY3NmI2OTM0YmMyNjYxMmY1NGYyNjRmMzBlZWQ3NGRmODk5NDEyMDllMTkxYmViYzBhMiJ9fX0="
+        lore:
+          - "{rivals}"
+          - ""
+          - "&c&lRivaler mod jer"
+          - "{rivals_against}"
+    levelup:
+      item:
+        slot: 30
+        name: "&d&lLevelup"
+        material: NETHER_STAR
+        lore:
+          - "{level_requirements}"
+    levelup-max:
+      item:
+        slot: 30
+        name: "&d&lLevelup"
+        material: NETHER_STAR
+        lore:
+          - "&cBanden er i maks level."
+    bank:
+      item:
+        slot: 32
+        name: "&e&lBank"
+        material: GOLD_INGOT
+        lore:
+          - "&8 ● &7Bank&8: &f$<bank>"
+    permissions:
+      item:
+        slot: 34
+        name: "&f&lRettigheder"
+        material: IRON_FENCE
+        lore:
+          - "&8 ● &7Relationer&8: &f<permission_relationships>"
+          - "&8 ● &7Invitation&8: &f<permission_invitations>"
+          - "&8 ● &7Butikken&8: &f<permission_shop>"
+          - "&8 ● &7Levelup&8: &f<permission_levelup>"

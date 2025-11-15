@@ -1,0 +1,8 @@
+id: relationships # Ikke rør denne.
+name: Relationer
+default: 3 # Officer
+slot: 19
+description:
+  - "&fAdgang til at tilføje"
+  - "&fog fjerne allierede"
+  - "&fog rivaler."

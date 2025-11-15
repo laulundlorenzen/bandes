@@ -1,0 +1,39 @@
+id: buy_allies
+items:
+  buy_item:
+    name: "&a&lKøb allierede"
+    material: GOLD_CHESTPLATE
+    slot: 20
+    lore:
+      - "&7Køb plads til en allieret mere."
+      - "&8&l » &7Nuværende&8: &b<max_allies>"
+      - "&8&l » &7Pris&8: &b${price}"
+  locked_max:
+    name: "&c&lKøb allierede"
+    material: BARRIER
+    slot: 20
+    lore:
+      - "&7Køb plads til en allieret mere."
+      - "&8&l » &cMaks opnået i dette level."
+variables:
+  max:
+    1: 2
+    2: 3
+    3: 5
+    4: 7
+    5: 8
+    7: 9
+    8: 10
+    10: 12
+  price:
+    2: 2500
+    3: 5000
+    4: 12500
+    5: 35000
+    6: 80000
+    7: 150000
+    8: 350000
+    9: 750000
+    10: 1250000
+    11: 1750000
+    12: 2500000

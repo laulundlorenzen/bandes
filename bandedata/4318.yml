@@ -1,0 +1,41 @@
+Navn: Simpelt
+Level: 1
+Bank: 0
+Members:
+  List:
+  - 6bed1514-551b-492d-ae08-3060a23427c2
+  6bed1514-551b-492d-ae08-3060a23427c2:
+    Level: 4
+    Name: Enkelt
+Medlemmer: 4
+Bandeskade: 100
+Allyskade: 100
+Alliancepladser: 1
+Rivalpladser: 1
+Promoterolle: 3
+Demoterolle: 3
+Alliancerolle: 3
+Rivalrolle: 3
+Levelrolle: 4
+FFrolle: 2
+Kickrolle: 2
+Namerolle: 4
+Neutralrolle: 3
+Inviterolle: 2
+Vagtvault: 0
+Kills: 2
+Døde: 0
+Område: 0
+Vagtkills: 0
+Officerkills: 0
+Inspektørkills: 0
+Direktørkills: 0
+Rivaler:
+  List: []
+Alliancer:
+  List: []
+Brød: 0
+String: 0
+Heads: 0
+Diagear: 0
+FriendlyFire: false

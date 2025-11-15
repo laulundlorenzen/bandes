@@ -1,0 +1,20 @@
+gui:
+  id: bande_shop
+  title: '&3&lBANDE &f&lBUTIKKEN'
+  rows: 6
+  slots:
+    top_border:
+      item:
+        material: STAINED_GLASS_PANE
+        data: 3
+    bottom_border:
+      item:
+        material: STAINED_GLASS_PANE
+    back_button:
+      item:
+        slot: 49
+        name: "&c&lGå tilbage"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ=="
+        lore:
+          - "&8&l » &7Gå til den forrige menu."

@@ -1,0 +1,41 @@
+items:
+  1: # Leder
+    name: "&d&l{permission}"
+    material: INK_SACK
+    data: 5
+    lore:
+      - "{description}"
+      - ""
+      - "&7Nuværende&8: {current}"
+      - ""
+      - "&8&l » &7Klik for at ændre"
+  2: # Admin
+    name: "&d&l{permission}"
+    material: INK_SACK
+    data: 13
+    lore:
+      - "{description}"
+      - ""
+      - "&7Nuværende&8: {current}"
+      - ""
+      - "&8&l » &7Klik for at ændre"
+  3: # Officer
+    name: "&d&l{permission}"
+    material: INK_SACK
+    data: 9
+    lore:
+      - "{description}"
+      - ""
+      - "&7Nuværende&8: {current}"
+      - ""
+      - "&8&l » &7Klik for at ændre"
+  4: # Medlem
+    name: "&d&l{permission}"
+    material: INK_SACK
+    data: 8
+    lore:
+      - "{description}"
+      - ""
+      - "&7Nuværende&8: {current}"
+      - ""
+      - "&8&l » &7Klik for at ændre"

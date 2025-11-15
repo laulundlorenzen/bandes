@@ -1,0 +1,7 @@
+id: invitations # Ikke rør denne.
+name: Invitationer
+default: 3 # Officer
+slot: 21
+description:
+  - "&fAdgang til at invitere"
+  - "&fmedlemmer."

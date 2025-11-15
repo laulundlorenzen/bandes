@@ -1,0 +1,17 @@
+level: 1 # Bandens level for at det er disse krav der gælder.
+requirements:
+  1:
+    requirement: "<shop_bandeskade><=95"
+    text:
+      completed: "&a&l✔ &aKøb bandeskade ned til &295%"
+      not-completed: "&c&l✘ &7Køb bandeskade ned til &c95%"
+  2:
+    requirement: "<amount_members>>=2"
+    text:
+      completed: "&a&l✔ &aOpnå &22 medlemmer&a i banden."
+      not-completed: "&c&l✘ &7Opnå &c2 medlemmer&7 i banden."
+  3:
+    requirement: "<amount_allies>>=1"
+    text:
+      completed: "&a&l✔ &aOpnå &21 allieret&a i banden."
+      not-completed: "&c&l✘ &7Opnå &c1 allieret&7 i banden."

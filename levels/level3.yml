@@ -1,0 +1,17 @@
+level: 3 # Bandens level for at det er disse krav der gælder.
+requirements:
+  1:
+    requirement: "<amount_allies>>=3"
+    text:
+      completed: "&a&l✔ &aOpnå &23 allierede&a i banden."
+      not-completed: "&c&l✘ &7Opnå &c3 allierede&7 i banden."
+  2:
+    requirement: "<amount_rivals_own>>=3"
+    text:
+      completed: "&a&l✔ &aOpnå &23 rivaler&a i banden."
+      not-completed: "&c&l✘ &7Opnå &c3 rivaler&7 i banden."
+  3:
+    requirement: "<stat_kills>>=175"
+    text:
+      completed: "&a&l✔ &aDræb &2175&a spillere."
+      not-completed: "&c&l✘ &7Dræb &c175&7 spillere."

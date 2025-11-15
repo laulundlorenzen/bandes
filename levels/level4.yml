@@ -1,0 +1,17 @@
+level: 4 # Bandens level for at det er disse krav der gælder.
+requirements:
+  1:
+    requirement: "<shop_bandeskade><=75"
+    text:
+      completed: "&a&l✔ &aKøb bandeskade ned til &275%"
+      not-completed: "&c&l✘ &7Køb bandeskade ned til &c75%"
+  2:
+    requirement: "<stat_bank>>=12000"
+    text:
+      completed: "&a&l✔ &aHave &2$12.000&a i bandens bank."
+      not-completed: "&c&l✘ &7Have &c$12.000&7 i bandens bank."
+  3:
+    requirement: "<stat_kills>>=350"
+    text:
+      completed: "&a&l✔ &aDræb &2350&a spillere."
+      not-completed: "&c&l✘ &7Dræb &c350&7 spillere."

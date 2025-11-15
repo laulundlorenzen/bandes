@@ -1,0 +1,16 @@
+id: bande_permissions
+enabled: true
+items:
+  bande_permissions:
+    name: "&a&lRettigheder"
+    material: IRON_CHESTPLATE
+    slot: 30
+    lore:
+      - "&8&l » &7Klik for at ændre bandens rettigheder"
+  locked_item:
+    name: "&c&lRettigheder"
+    material: BARRIER
+    slot: 30
+    lore:
+      - "&7Du har ikke adgang til at"
+      - "&7ændre bandens rettigheder."

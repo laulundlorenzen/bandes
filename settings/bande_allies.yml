@@ -1,0 +1,10 @@
+id: bande_allies
+enabled: true
+items:
+  bande_allies:
+    name: "&a&lAllierede"
+    material: INK_SACK
+    data: 10
+    slot: 23
+    lore:
+      - "&8&l » &7Klik for at ændre på bandens allierede."

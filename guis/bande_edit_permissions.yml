@@ -1,0 +1,56 @@
+gui:
+  id: edit_permission
+  title: '&3&lÆNDRE &f&l{permission_upper}'
+  rows: 5
+  slots:
+    top_border:
+      item:
+        material: STAINED_GLASS_PANE
+        data: 3
+    bottom_border:
+      item:
+        material: STAINED_GLASS_PANE
+    back_button:
+      item:
+        slot: 40
+        name: "&c&lGå tilbage"
+        material: SKULL
+        value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmViNTg4YjIxYTZmOThhZDFmZjRlMDg1YzU1MmRjYjA1MGVmYzljYWI0MjdmNDYwNDhmMThmYzgwMzQ3NWY3In19fQ=="
+        lore:
+          - "&8&l » &7Gå til den forrige menu."
+    1: # Leader
+      item:
+        slot: 25
+        name: "&5&lLeder"
+        material: INK_SACK
+        data: 5
+        lore:
+          - "&7Ændre rettigheden til&8:"
+          - "&8» &5&lLeder"
+    2: # Admin
+      item:
+        slot: 23
+        name: "&5&lAdmin"
+        material: INK_SACK
+        data: 13
+        lore:
+          - "&7Ændre rettigheden til&8:"
+          - "&8» &5&lAdmin"
+    3: # Officer
+      item:
+        slot: 21
+        name: "&d&lOfficer"
+        material: INK_SACK
+        data: 9
+        lore:
+          - "&7Ændre rettigheden til&8:"
+          - "&8» &d&lOfficer"
+    4: # Medlem
+      item:
+        slot: 19
+        name: "&7&lMedlem"
+        material: INK_SACK
+        data: 8
+        lore:
+          - "&7Ændre rettigheden til&8:"
+          - "&8» &7&lMedlem"

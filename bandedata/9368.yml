@@ -1,0 +1,53 @@
+Navn: LakeGang
+Level: 1
+Bank: 161000
+Members:
+  List:
+  - 6755dfad-37c1-4348-a3d9-557286f68ee8
+  - 1694c509-ada3-4527-b3b8-8fc6acc2b63c
+  - a9781cce-5448-4b40-bc5c-9d5e73a37833
+  - c6929bf3-b49e-458f-81f7-08344ce62db8
+  a9781cce-5448-4b40-bc5c-9d5e73a37833:
+    Level: 4
+    Name: 748kr
+  1694c509-ada3-4527-b3b8-8fc6acc2b63c:
+    Level: 3
+    Name: Mavsiz
+  6755dfad-37c1-4348-a3d9-557286f68ee8:
+    Level: 3
+    Name: Mavsi
+  c6929bf3-b49e-458f-81f7-08344ce62db8:
+    Level: 1
+    Name: FarmerMohammed
+Medlemmer: 4
+Bandeskade: 100
+Allyskade: 100
+Alliancepladser: 1
+Rivalpladser: 1
+Promoterolle: 3
+Demoterolle: 3
+Alliancerolle: 3
+Rivalrolle: 3
+Levelrolle: 4
+FFrolle: 2
+Kickrolle: 2
+Namerolle: 4
+Neutralrolle: 3
+Inviterolle: 2
+Vagtvault: 0
+Kills: 56
+Døde: 9
+Område: 0
+Vagtkills: 0
+Officerkills: 0
+Inspektørkills: 0
+Direktørkills: 0
+Rivaler:
+  List: []
+Alliancer:
+  List: []
+Brød: 0
+String: 0
+Heads: 0
+Diagear: 0
+FriendlyFire: false

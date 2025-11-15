@@ -1,0 +1,29 @@
+id: bande_skade
+items:
+  buy_item:
+    name: "&b&lKøb bandeskade"
+    material: DIAMOND_SWORD
+    slot: 23
+    lore:
+      - "&7Køb mindre chance for at skade din bande."
+      - "&8&l » &7Nuværende&8: &b<shop_bandeskade>%"
+      - "&8&l » &7Pris&8: &b${price}"
+  locked_max:
+    name: "&c&lKøb bandeskade"
+    material: BARRIER
+    slot: 23
+    lore:
+      - "&7Køb mindre chance for at skade din bande."
+      - "&8&l » &cMaks opnået."
+variables:
+  max: # Intet maximum.
+    1: 0
+  price:
+    0: 1500000 # 0-4
+    5: 500000 # 5-14
+    15: 300000 # 15-24
+    25: 250000 # 25-44
+    45: 200000 # 45-49
+    50: 150000 # 50-64
+    65: 4500 # 65-74
+    75: 2000 # 75-100

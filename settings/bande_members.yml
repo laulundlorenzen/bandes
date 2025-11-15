@@ -1,0 +1,9 @@
+id: bande_members
+enabled: true
+items:
+  bande_members:
+    name: "&b&lMedlemmer"
+    material: SKULL
+    slot: 21
+    lore:
+      - "&8&l » &7Klik for at se og administere bandens medlemmer."

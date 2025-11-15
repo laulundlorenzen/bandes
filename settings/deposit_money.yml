@@ -1,0 +1,14 @@
+id: deposit_money
+enabled: true
+items:
+  deposit_money:
+    name: "&e&lBank"
+    material: GOLD_INGOT
+    slot: 28
+    lore:
+      - "&7Indsæt penge i banden, for at købe ting"
+      - "&7i bande shoppen eller ændre bandens navn."
+      - ""
+      - "&c&l» &7Penge der indsættes kan ikke hæves ud."
+      - ""
+      - "&e&l» &7Klik for at indsætte penge."
